@@ -1,10 +1,12 @@
-/* mmMy brand colours */
+/* ===== My Brand colours ===== */
 :root {
   --purple: #4f2378;
   --teal: #6fb3ad;
+  --mint: #a6e3d9;
+  --lavender: #a594c4;
 }
 
-/* FfffFFonts */
+/* ===== Fonts ===== */
 body {
   font-family: "Urbanist", sans-serif;
 }
@@ -14,7 +16,7 @@ h1, h2 {
   color: var(--purple);
 }
 
-
+/* ===== Background colours ===== */
 .bg-purple {
   background-color: var(--purple);
 }
@@ -22,15 +24,35 @@ h1, h2 {
 .bg-teal {
   background-color: var(--teal);
 }
-.hero {
-  position: relative;
+
+.bg-mint {
+  background-color: var(--mint);
 }
 
+.bg-lavender {
+  background-color: var(--lavender);
+}
 
+/* ===== BBButtons ===== */
+.btn-teal {
+  background-color: var(--teal);
+  color: white;
+}
+
+.btn-teal:hover {
+  background-color: var(--purple);
+  color: white;
+}
+
+/* ===== Icons ===== */
 .icon-white {
   filter: invert(1);
 }
 
+/* ===== Heroooo===== */
+.hero {
+  position: relative;
+}
 
 .hero-img {
   width: 100%;
@@ -46,7 +68,19 @@ h1, h2 {
   max-width: 420px;
 }
 
+/* ===== Product page ===== */
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-block;
+}
 
+.qty-input {
+  max-width: 90px;
+}
+
+/* ===== Mobile  ===== */
 @media (max-width: 767px) {
   .hero-img {
     height: 250px;
@@ -58,37 +92,4 @@ h1, h2 {
     max-width: none;
     padding: 24px;
   }
-}
-
-.swatch {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  display: inline-block;
-}
-
-.btn-teal {
-  background-color: var(--teal);
-  color: white;
-}
-
-.btn-teal:hover {
-  background-color: var(--purple);
-  color: white;
-}
-
-.bg-lavender {
-  background-color: #a594c4;
-}
-
-.badge.bg-teal {
-  background-color: #6fb3ad;
-}
-
-.bg-mint {
-  background-color: #a6e3d9;
-}
-
-.icon-white {
-  filter: invert(1);
 }
