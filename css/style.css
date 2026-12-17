@@ -1,0 +1,94 @@
+/* mmMy brand colours */
+:root {
+  --purple: #4f2378;
+  --teal: #6fb3ad;
+}
+
+/* FfffFFonts */
+body {
+  font-family: "Urbanist", sans-serif;
+}
+
+h1, h2 {
+  font-family: "DM Serif Display", serif;
+  color: var(--purple);
+}
+
+
+.bg-purple {
+  background-color: var(--purple);
+}
+
+.bg-teal {
+  background-color: var(--teal);
+}
+.hero {
+  position: relative;
+}
+
+
+.icon-white {
+  filter: invert(1);
+}
+
+
+.hero-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  right: 8%;
+  transform: translateY(-50%);
+  max-width: 420px;
+}
+
+
+@media (max-width: 767px) {
+  .hero-img {
+    height: 250px;
+  }
+
+  .hero-text {
+    position: static;
+    transform: none;
+    max-width: none;
+    padding: 24px;
+  }
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.btn-teal {
+  background-color: var(--teal);
+  color: white;
+}
+
+.btn-teal:hover {
+  background-color: var(--purple);
+  color: white;
+}
+
+.bg-lavender {
+  background-color: #a594c4;
+}
+
+.badge.bg-teal {
+  background-color: #6fb3ad;
+}
+
+.bg-mint {
+  background-color: #a6e3d9;
+}
+
+.icon-white {
+  filter: invert(1);
+}
